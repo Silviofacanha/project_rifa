@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rifa em JavaScript</title>
+    <link rel="stylesheet" href="style.css"> <!-- Opcional: para estilização -->
+   
+</head>
+<body>
+    <div class="container">
+        <h1>Sorteio de Rifa</h1>
+        <div class="lotes-info">
+            <div class="lote">
+                <h3>Lote 1</h3>
+                <p><strong>Silvio</strong></p>
+                <p>1 a 50</p>
+            </div>
+            <div class="lote">
+                <h3>Lote 2</h3>
+                <p><strong>André</strong></p>
+                <p>51 a 100</p>
+            </div>
+            <div class="lote">
+                <h3>Lote 3</h3>
+                <p><strong>Maria</strong></p>
+                <p>101 a 150</p>
+            </div>
+            <div class="lote">
+                <h3>Lote 4</h3>
+                <p><strong>José</strong></p>
+                <p>151 a 200</p>
+            </div>
+            <div class="lote">
+                <h3>Lote 5</h3>
+                <p><strong>Antonio</strong></p>
+                <p>201 a 250</p>
+            </div>
+            <div class="lote">
+                <h3>Lote 6</h3>
+                <p><strong>Matheus</strong></p>
+                <p>251 a 300</p>
+            </div>
+            <div class="lote">
+                <h3>Lote 7</h3>
+                <p><strong>Mariana</strong></p>
+                <p>301 a 350</p>
+            </div>
+            <div class="lote">
+                <h3>Lote 8</h3>
+                <p><strong>Simone</strong></p>
+                <p>351 a 400</p>
+            </div>
+            <div class="lote">
+                <h3>Lote 9</h3>
+                <p><strong>Cacio</strong></p>
+                <p>401 a 450</p>
+            </div>
+            <div class="lote">
+                <h3>Lote 10</h3>
+                <p><strong>Hanna</strong></p>
+                <p>451 a 500</p>
+            </div>
+        </div>
+        <button onclick="sortearNumero()">Sortear</button>
+        <div class="resultado-box">
+            <p>Número sorteado: <span id="numero">...</span></p>
+            <p>Pertence a: <span id="proprietario">...</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
